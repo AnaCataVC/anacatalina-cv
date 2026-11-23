@@ -103,7 +103,7 @@ export interface CVData {
 
 export const cvData: CVData = {
   meta: {
-    lastUpdated: '2026-10-31'
+    lastUpdated: '2026-11-23'
   },
   basics: {
     contact: {
@@ -138,8 +138,8 @@ export const cvData: CVData = {
         }
       ],
       pdf: {
-        es: 'Ingeniera Civil especializada en Ciencia de Datos, Machine Learning, IA Agéntica e Ingeniería de Datos. Combina una rigurosa base matemática con experiencia en producción diseñando infraestructura agéntica con Model Context Protocol (MCP), sistemas distribuidos de alta disponibilidad, pipelines de datos a gran escala en Google Cloud (BigQuery, Dataflow, Pub/Sub, Airflow) y modelos predictivos. Trayectoria comprobada liderando equipos técnicos multidisciplinarios con foco en arquitectura resiliente e impacto de negocio.',
-        en: 'Civil Engineer specialized in Data Science, Machine Learning, Agentic AI, and Data Engineering. Combines a rigorous mathematical foundation with production experience designing Model Context Protocol (MCP) agentic infrastructure, high-availability distributed systems, large-scale data pipelines on Google Cloud (BigQuery, Dataflow, Pub/Sub, Airflow), and predictive models. Proven track record leading multidisciplinary technical teams focused on resilient architecture and business impact.'
+        es: 'Ingeniera Civil especializada en Ciencia de Datos, Machine Learning, IA Agéntica e Ingeniería de Datos. Combina una rigurosa base matemática con experiencia en producción diseñando infraestructura agéntica con Model Context Protocol (MCP), sistemas distribuidos de alta disponibilidad, pipelines de datos a gran escala en Google Cloud (BigQuery, Dataform, Dataflow, Pub/Sub, Airflow) y modelos predictivos. Trayectoria comprobada liderando equipos técnicos multidisciplinarios con foco en arquitectura resiliente e impacto de negocio.',
+        en: 'Civil Engineer specialized in Data Science, Machine Learning, Agentic AI, and Data Engineering. Combines a rigorous mathematical foundation with production experience designing Model Context Protocol (MCP) agentic infrastructure, high-availability distributed systems, large-scale data pipelines on Google Cloud (BigQuery, Dataform, Dataflow, Pub/Sub, Airflow), and predictive models. Proven track record leading multidisciplinary technical teams focused on resilient architecture and business impact.'
       }
     }
   },
@@ -163,38 +163,38 @@ export const cvData: CVData = {
       badgeVariant: 'violet',
       bullets: [
         {
-          es: 'Diseño y despliegue en producción de <strong class="text-slate-800 dark:text-slate-100 font-semibold">infraestructura agéntica multi-agente basada en Model Context Protocol (MCP)</strong> para motores de planificación logística, implementando delegación por dominios, flujos <em>Human-in-the-Loop</em>, suites de evaluación en producción (<em>Agent Evals</em>), guardrails deterministas y estado distribuido con Redis en Kubernetes.',
-          en: 'Design and production deployment of <strong class="text-slate-800 dark:text-slate-100 font-semibold">multi-agent infrastructure leveraging Model Context Protocol (MCP)</strong> for logistics planning engines, implementing domain-scoped subagent delegation, <em>Human-in-the-Loop</em> confirmation workflows, production evaluation suites (<em>Agent Evals</em>), deterministic guardrails, and distributed state on Kubernetes with Redis.'
+          es: 'Diseño y despliegue en producción de <strong class="text-slate-800 dark:text-slate-100 font-semibold">infraestructura agéntica multi-agente basada en Model Context Protocol (MCP)</strong> que integra copilotos operacionales y flujos de ruteo automático con motores de optimización logística, implementando delegación por dominios, flujos <em>Human-in-the-Loop</em>, suites de evaluación en producción (<em>Agent Evals</em>), guardrails deterministas y estado distribuido con Redis en Kubernetes.',
+          en: 'Design and production deployment of <strong class="text-slate-800 dark:text-slate-100 font-semibold">multi-agent infrastructure leveraging Model Context Protocol (MCP)</strong> integrating operational copilots and automated routing workflows with logistics optimization engines, implementing domain-scoped subagent delegation, <em>Human-in-the-Loop</em> confirmation workflows, production evaluation suites (<em>Agent Evals</em>), deterministic guardrails, and distributed state on Kubernetes with Redis.'
         },
         {
           es: '<strong class="text-slate-800 dark:text-slate-100 font-semibold">Arquitectura y evolución de una plataforma distribuida de geolocalización y geocodificación directa/inversa multi-proveedor</strong>, diseñando motores de puntaje de confianza (<em>confidence scoring</em>), <em>fallbacks</em> resilientes, paralelización de consultas con reutilización de sesiones HTTP y redacción automática de PII.',
           en: '<strong class="text-slate-800 dark:text-slate-100 font-semibold">Architecture and evolution of a distributed multi-provider forward and reverse geocoding platform</strong>, designing confidence-scoring engines, cross-provider fallback strategies, parallelized request execution with HTTP connection pooling, and automated PII redaction.'
         },
         {
-          es: 'Gestión y modelado de datos a gran escala en <strong class="text-slate-800 dark:text-slate-100 font-semibold">Google BigQuery</strong>, canalizaciones de procesamiento distribuido con <strong class="text-slate-800 dark:text-slate-100 font-semibold">Google Cloud Dataflow / Apache Beam</strong> y orquestación con <strong class="text-slate-800 dark:text-slate-100 font-semibold">Google Pub/Sub y Apache Airflow</strong>, garantizando linaje de datos y telemetría crítica.',
-          en: 'Large-scale data modeling in <strong class="text-slate-800 dark:text-slate-100 font-semibold">Google BigQuery</strong>, distributed processing pipelines with <strong class="text-slate-800 dark:text-slate-100 font-semibold">Google Cloud Dataflow / Apache Beam</strong>, and event orchestration with <strong class="text-slate-800 dark:text-slate-100 font-semibold">Google Pub/Sub and Apache Airflow</strong>, ensuring data lineage, operational reliability, and real-time telemetry.'
+          es: 'Gestión, transformación y modelado de datos a gran escala en <strong class="text-slate-800 dark:text-slate-100 font-semibold">Google BigQuery y Dataform</strong>, canalizaciones de procesamiento distribuido con <strong class="text-slate-800 dark:text-slate-100 font-semibold">Google Cloud Dataflow / Apache Beam</strong> y orquestación con <strong class="text-slate-800 dark:text-slate-100 font-semibold">Google Pub/Sub y Apache Airflow</strong>, garantizando linaje de datos y telemetría crítica.',
+          en: 'Large-scale data modeling and transformation in <strong class="text-slate-800 dark:text-slate-100 font-semibold">Google BigQuery and Dataform</strong>, distributed processing pipelines with <strong class="text-slate-800 dark:text-slate-100 font-semibold">Google Cloud Dataflow / Apache Beam</strong>, and event orchestration with <strong class="text-slate-800 dark:text-slate-100 font-semibold">Google Pub/Sub and Apache Airflow</strong>, ensuring data lineage, operational reliability, and real-time telemetry.'
         },
         {
-          es: 'Participación en la evolución y operación de <strong class="text-slate-800 dark:text-slate-100 font-semibold">modelos predictivos en producción</strong>, automatizando flujos de reentrenamiento y monitoreo de desempeño.',
-          en: 'Contribution to the evolution and operation of <strong class="text-slate-800 dark:text-slate-100 font-semibold">production predictive models</strong>, automating retraining workflows and performance monitoring.'
+          es: 'Evolución y operación de <strong class="text-slate-800 dark:text-slate-100 font-semibold">modelos predictivos en producción</strong> automatizando flujos de reentrenamiento y monitoreo de desempeño, junto con <strong class="text-slate-800 dark:text-slate-100 font-semibold">revisión arquitectónica y aseguramiento de calidad de código transversal</strong> en servicios de IA agéntica, motores de optimización matemática e infraestructura en Kubernetes.',
+          en: 'Evolution and operation of <strong class="text-slate-800 dark:text-slate-100 font-semibold">production predictive models</strong> automating retraining workflows and performance monitoring, alongside <strong class="text-slate-800 dark:text-slate-100 font-semibold">cross-stack architectural review and code quality assurance</strong> across agentic AI services, mathematical optimization engines, and Kubernetes infrastructure.'
         }
       ],
       pdfBullets: [
         {
-          es: 'Diseño y despliegue de infraestructura multi-agente en producción con Model Context Protocol (MCP), delegación por dominios, flujos Human-in-the-Loop, evaluación automatizada (Evals) y estado en Redis/Kubernetes.',
-          en: 'Designed and deployed production multi-agent infrastructure using Model Context Protocol (MCP), domain subagent delegation, Human-in-the-Loop workflows, automated evaluation suites, and Redis/Kubernetes state.'
+          es: 'Diseño y despliegue de infraestructura multi-agente con Model Context Protocol (MCP) que integra copilotos operacionales y ruteo automático con motores de optimización, flujos Human-in-the-Loop, Evals y Redis/Kubernetes.',
+          en: 'Designed and deployed multi-agent infrastructure using Model Context Protocol (MCP) integrating operational copilots and automated routing with optimization engines, Human-in-the-Loop workflows, Evals, and Redis/Kubernetes.'
         },
         {
           es: 'Arquitectura de plataforma distribuida de geocodificación directa/inversa multi-proveedor con puntaje de confianza, fallbacks resilientes, paralelización de consultas, connection pooling HTTP y sanitización de PII.',
           en: 'Architected a high-availability multi-provider forward/reverse geocoding platform with confidence scoring, resilient fallbacks, parallelized execution, HTTP connection pooling, and PII sanitization.'
         },
         {
-          es: 'Modelado de datos en Google BigQuery, procesamiento distribuido con Google Cloud Dataflow y orquestación de eventos con Google Pub/Sub y Apache Airflow, asegurando linaje y confiabilidad operativa.',
-          en: 'Data modeling in Google BigQuery, distributed processing with Google Cloud Dataflow, and event orchestration with Google Pub/Sub and Apache Airflow, ensuring lineage and operational reliability.'
+          es: 'Modelado y transformación de datos en Google BigQuery y Dataform, procesamiento distribuido con Cloud Dataflow y orquestación con Google Pub/Sub y Apache Airflow, asegurando linaje y confiabilidad operativa.',
+          en: 'Data modeling and transformation in Google BigQuery and Dataform, distributed processing with Cloud Dataflow, and orchestration with Google Pub/Sub and Apache Airflow, ensuring lineage and reliability.'
         },
         {
-          es: 'Automatización de pipelines de reentrenamiento y monitoreo operativo para modelos predictivos de Machine Learning en producción.',
-          en: 'Automated retraining pipelines and operational monitoring for production Machine Learning predictive models.'
+          es: 'Automatización de reentrenamiento y monitoreo de modelos ML en producción, junto con revisión arquitectónica y aseguramiento de calidad de código transversal en servicios de IA, optimización y Kubernetes.',
+          en: 'Automated retraining and monitoring for production ML models, alongside cross-stack architectural review and code quality assurance across AI, mathematical optimization, and Kubernetes services.'
         }
       ]
     },
@@ -372,15 +372,15 @@ export const cvData: CVData = {
         en: 'Cloud & DevOps:'
       },
       skills: [
-        { name: 'Google Cloud Platform (BigQuery, Dataflow, Cloud Run, Artifact Registry, Pub/Sub, Cloud Storage, GKE)' },
+        { name: 'Google Cloud Platform (BigQuery, Dataform, Dataflow, Cloud Run, Artifact Registry, Pub/Sub, Cloud Storage, GKE)' },
         { name: 'ArgoCD' },
         { name: 'Git' },
         { name: 'GitHub' },
         { name: 'Bitbucket' }
       ],
       pdfFormatted: {
-        es: 'Google Cloud Platform (BigQuery, Dataflow, Cloud Run, Artifact Registry, Google Pub/Sub, Cloud Storage, GKE) | ArgoCD | Git | GitHub | Bitbucket.',
-        en: 'Google Cloud Platform (BigQuery, Dataflow, Cloud Run, Artifact Registry, Google Pub/Sub, Cloud Storage, GKE) | ArgoCD | Git | GitHub | Bitbucket.'
+        es: 'Google Cloud Platform (BigQuery, Dataform, Dataflow, Cloud Run, Artifact Registry, Google Pub/Sub, Cloud Storage, GKE) | ArgoCD | Git | GitHub | Bitbucket.',
+        en: 'Google Cloud Platform (BigQuery, Dataform, Dataflow, Cloud Run, Artifact Registry, Google Pub/Sub, Cloud Storage, GKE) | ArgoCD | Git | GitHub | Bitbucket.'
       }
     },
     {
