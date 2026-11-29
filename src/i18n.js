@@ -245,8 +245,8 @@ export const translations = {
     en: "© 2026 <a href=\"https://ana-catalina.com/\" class=\"hover:text-brand-purple dark:hover:text-brand-purple transition-colors\">Ana-Catalina Villalobos Contardo</a>. All rights reserved."
   },
   "footer.project": {
-    es: "Ficha técnica y arquitectura de este sitio en el <a href=\"https://projects.ana-catalina.com/anacatalina-cv\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-brand-purple dark:text-brand-violet-light hover:underline font-medium\">portafolio de proyectos</a>.",
-    en: "Technical specs and site architecture in the <a href=\"https://projects.ana-catalina.com/en/anacatalina-cv\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-brand-purple dark:text-brand-violet-light hover:underline font-medium\">projects portfolio</a>."
+    es: "Ficha técnica y arquitectura de este sitio en el <a href=\"https://projects.ana-catalina.com/anacatalina-cv\" class=\"text-brand-purple dark:text-brand-violet-light hover:underline font-medium\">portafolio de proyectos</a>.",
+    en: "Technical specs and site architecture in the <a href=\"https://projects.ana-catalina.com/en/anacatalina-cv\" class=\"text-brand-purple dark:text-brand-violet-light hover:underline font-medium\">projects portfolio</a>."
   },
   "footer.template": {
     es: "¿Quieres armar tu propio CV? Código libre en la <a href=\"https://github.com/AnaCataVC/my-cv/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-brand-purple dark:text-brand-violet-light hover:underline font-medium\">plantilla base en GitHub</a> (repo archivado).",

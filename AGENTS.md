@@ -81,8 +81,9 @@ Defined in `src/styles.css` under the `@theme` block (Tailwind v4 CSS-first conf
 ### Pastel Support Tokens
 | Token          | Hex       | Usage                                    |
 | -------------- | --------- | ---------------------------------------- |
-| `pastelLilac`  | `#c7b8ea` | Accents, badges, decorative borders      |
-| `pastelPink`   | `#f7c6d9` | Hover states, tags, highlights           |
+| `pastelLilac`  | `#cdb4f6` | Accents, badges, decorative borders      |
+| `pastelPink`   | `#fbcfe8` | Hover states, tags, highlights           |
+| `pastelCyan`   | `#b2eff7` | Code callouts, subtle pill active borders |
 | `pastelBlue`   | `#bcdffb` | Section backgrounds, cards               |
 | `pastelMint`   | `#c8f3e0` | Success indicators, fresh accents        |
 

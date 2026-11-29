@@ -128,14 +128,12 @@ const structuredData = {
 
           <!-- Interactive Profile Card / Medallion -->
           <div class="relative pt-2 group/avatar">
-            <!-- Decorative outline glow / Ambient medallion glow -->
-            <div class="absolute -inset-1 rounded-[26.5px] blur-sm opacity-10 dark:opacity-15 bg-brand-purple pointer-events-none transition-opacity duration-500 group-hover/avatar:opacity-20"></div>
+            <!-- Subtle ambient glow -->
+            <div class="absolute -inset-1 rounded-[24px] blur-md opacity-15 dark:opacity-20 bg-gradient-to-tr from-brand-violet/40 to-brand-aqua/40 pointer-events-none transition-opacity duration-500 group-hover/avatar:opacity-30"></div>
 
-            <!-- Avatar medallion frame with solid primary color border -->
-            <div class="relative p-[2.5px] rounded-[22.5px] bg-brand-purple shadow-sm transition-all duration-300 group-hover/avatar:scale-[1.01]">
-              <div class="relative w-56 h-56 sm:w-64 sm:h-64 bg-white dark:bg-slate-800 p-2 rounded-[20px] flex items-center justify-center overflow-hidden">
-                <Image src={fotoPerfil} alt="Ana-Catalina Villalobos" width={320} height={320} loading="eager" fetchpriority="high" format="webp" quality={80} class="w-full h-full object-cover rounded-xl" />
-              </div>
+            <!-- Glass-framed avatar card (concentric radii: R_outer=20px, padding=8px -> R_inner=12px) -->
+            <div class="relative w-56 h-56 sm:w-64 sm:h-64 bg-white/90 dark:bg-slate-800/90 backdrop-blur-sm p-2 rounded-[20px] ring-1 ring-slate-200/80 dark:ring-white/10 shadow-lg flex items-center justify-center overflow-hidden transition-transform duration-300 group-hover/avatar:scale-[1.01]">
+              <Image src={fotoPerfil} alt="Ana-Catalina Villalobos" width={320} height={320} loading="eager" fetchpriority="high" format="webp" quality={80} class="w-full h-full object-cover rounded-[12px]" />
             </div>
             
             <!-- Minimal tag overlay linked to SimpliRoute experience -->
@@ -154,7 +152,7 @@ const structuredData = {
 
           <!-- Action Buttons (Mobile) -->
           <div class="flex md:hidden flex-wrap items-center justify-center gap-3 w-56 sm:w-64">
-            <a href={`ACVC_es.pdf?v=${cvData.meta.lastUpdated}`} target="_blank" rel="noopener noreferrer" data-i18n="hero.downloadBtn" data-i18n-href="hero.cvUrl" class="touch-manipulation flex-1 min-w-[140px] inline-flex items-center justify-center px-6 py-3 rounded-2xl bg-gradient-to-r from-violet-600 to-brand-violet hover:from-violet-500 hover:to-brand-violet-light shadow-sm hover:shadow-[0_0_22px_rgba(139,92,246,0.45)] transition-all transform hover:-translate-y-0.5 text-white tracking-wide font-semibold text-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-purple focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900">
+            <a href={`ACVC_es.pdf?v=${cvData.meta.lastUpdated}`} target="_blank" rel="noopener noreferrer" data-i18n="hero.downloadBtn" data-i18n-href="hero.cvUrl" class="touch-manipulation flex-1 min-w-[140px] inline-flex items-center justify-center px-6 py-3 rounded-2xl bg-gradient-to-r from-violet-600 to-brand-violet hover:from-violet-500 hover:to-brand-violet-light ring-1 ring-inset ring-white/20 shadow-sm hover:shadow-[0_0_22px_rgba(139,92,246,0.45)] transition-all transform hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] text-white tracking-wide font-semibold text-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-purple focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900">
               Descargar CV
             </a>
           </div>
@@ -170,7 +168,7 @@ const structuredData = {
             <a href="https://github.com/AnaCataVC/" target="_blank" rel="noopener noreferrer" class="touch-manipulation flex items-center justify-center w-10 h-10 rounded-full bg-slate-50/80 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400 hover:bg-cyan-500/10 dark:hover:bg-slate-700 hover:text-brand-aqua dark:hover:text-brand-aqua hover:border-brand-aqua/50 dark:hover:border-brand-aqua/50 transition-all duration-300 transform hover:-translate-y-0.5 shadow-sm hover:shadow-[0_0_15px_rgba(46,230,229,0.2)] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-purple focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900" title="Perfil de GitHub de Ana-Catalina" aria-label="Perfil de GitHub de Ana-Catalina" data-i18n-aria="aria.github">
               <svg class="w-5 h-5" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
             </a>
-            <a href="https://projects.ana-catalina.com/" target="_blank" rel="noopener noreferrer" class="touch-manipulation flex items-center justify-center w-10 h-10 rounded-full bg-slate-50/80 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400 hover:bg-cyan-500/10 dark:hover:bg-slate-700 hover:text-brand-aqua dark:hover:text-brand-aqua hover:border-brand-aqua/50 dark:hover:border-brand-aqua/50 transition-all duration-300 transform hover:-translate-y-0.5 shadow-sm hover:shadow-[0_0_15px_rgba(46,230,229,0.2)] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-purple focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900" title="Portafolio de Proyectos de Ana-Catalina" aria-label="Portafolio de Proyectos de Ana-Catalina" data-i18n-aria="aria.projects">
+            <a href="https://projects.ana-catalina.com/" class="touch-manipulation flex items-center justify-center w-10 h-10 rounded-full bg-slate-50/80 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400 hover:bg-cyan-500/10 dark:hover:bg-slate-700 hover:text-brand-aqua dark:hover:text-brand-aqua hover:border-brand-aqua/50 dark:hover:border-brand-aqua/50 transition-all duration-300 transform hover:-translate-y-0.5 shadow-sm hover:shadow-[0_0_15px_rgba(46,230,229,0.2)] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-purple focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900" title="Portafolio de Proyectos de Ana-Catalina" aria-label="Portafolio de Proyectos de Ana-Catalina" data-i18n-aria="aria.projects">
               <svg class="w-5 h-5" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M10 10.5 8 13l2 2.5"/><path d="m14 10.5 2 2.5-2 2.5"/><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></svg>
             </a>
             <span class="text-sm inline-flex md:hidden items-center space-x-1.5 font-medium whitespace-nowrap mt-2">
