@@ -387,6 +387,52 @@ if (fs.existsSync(mcpSyncScript)) {
 }
 
 // -----------------------------------------------------------------------------
+// 7. Auditing Design System Parity
+// -----------------------------------------------------------------------------
+console.log('\n7. Auditing Design System Parity...');
+
+const stylesCss = fs.readFileSync(path.join(projectRoot, 'src/styles.css'), 'utf8');
+if (stylesCss.includes('#cdb4f6') && stylesCss.includes('#fbcfe8') && stylesCss.includes('#b2eff7')) {
+  reportPass('Unified Pastel-Tech tokens (#cdb4f6, #fbcfe8, #b2eff7) verified in src/styles.css.');
+} else {
+  reportFail('src/styles.css is missing unified Pastel-Tech tokens (#cdb4f6, #fbcfe8, #b2eff7).');
+}
+if (stylesCss.includes('#c7b8ea') || stylesCss.includes('#f7c6d9')) {
+  reportFail('Legacy pastel hex codes (#c7b8ea / #f7c6d9) detected in src/styles.css.');
+}
+
+const poppyComponent = fs.readFileSync(path.join(projectRoot, 'src/components/PoppyBackground.astro'), 'utf8');
+if (poppyComponent.includes('mask-image') && fs.existsSync(path.join(projectRoot, 'public/poppy-bg.svg'))) {
+  reportPass('PoppyBackground uses CSS mask-image with public/poppy-bg.svg.');
+} else {
+  reportFail('PoppyBackground must use CSS mask-image with public/poppy-bg.svg.');
+}
+
+const srcFilesForLinks = getFiles(path.join(projectRoot, 'src'), /\.(astro|js|ts)$/);
+const siblingBlankRegex = /href=["\\']https:\/\/(?:[a-z0-9-]+\.)?ana-catalina\.com[^"\\']*["\\'][^>]*target=["\\']_blank["\\']/;
+let siblingBlankErrors = 0;
+for (const file of srcFilesForLinks) {
+  const content = fs.readFileSync(file, 'utf8');
+  if (siblingBlankRegex.test(content)) {
+    reportFail(`Sibling *.ana-catalina.com link uses target="_blank" in ${path.relative(projectRoot, file)}`);
+    siblingBlankErrors++;
+  }
+}
+if (siblingBlankErrors === 0) {
+  reportPass('Ecosystem navigation invariant verified (no target="_blank" on *.ana-catalina.com links).');
+}
+
+const localDesignSystem = path.join(projectRoot, 'docs/DESIGN_SYSTEM.md');
+const homepageDesignSystem = path.resolve(projectRoot, '../anacatalina-homepage/docs/DESIGN_SYSTEM.md');
+if (fs.existsSync(homepageDesignSystem)) {
+  if (fs.existsSync(localDesignSystem) && fs.readFileSync(localDesignSystem, 'utf8') === fs.readFileSync(homepageDesignSystem, 'utf8')) {
+    reportPass('docs/DESIGN_SYSTEM.md matches canonical SSOT in ../anacatalina-homepage.');
+  } else {
+    reportWarn('docs/DESIGN_SYSTEM.md differs from ../anacatalina-homepage/docs/DESIGN_SYSTEM.md.');
+  }
+}
+
+// -----------------------------------------------------------------------------
 // Summary
 // -----------------------------------------------------------------------------
 console.log('\n======================================================');
