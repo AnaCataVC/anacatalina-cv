@@ -22,7 +22,7 @@ const currentRole = cvData.experience[0];
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
-  "dateModified": cvData.meta.lastUpdated,
+  "dateModified": `${cvData.meta.lastUpdated}T00:00:00Z`,
   "mainEntity": {
     "@type": "Person",
     "name": cvData.basics.contact.name,
